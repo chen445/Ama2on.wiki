@@ -2,14 +2,14 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
+| first_name      | string    | not null                  |
+| last_name       | string    | not null                  |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
 
@@ -48,7 +48,8 @@
 | reviewer_id | integer   | not null, indexed, foreign key |
 | product_id  | integer   | not null, indexed, foreign key |
 | rating      | integer   | not null                       |
-| comment     | text      | not null                       |
+| title       | string    | not null                       |
+| body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
