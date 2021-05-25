@@ -1,0 +1,58 @@
+## User
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| username        | string    | not null, indexed, unique |
+| email           | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+
+## Product
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| id                  | integer   | not null, primary key          |
+| product_name        | string    | not null, indexed                       |
+| price               | float     | not null                       |
+| seller_id           | string    | not null, indexed, foreign key |
+| product_description | text      | not null                       |
+| created_at          | datetime  | not null                       |
+| updated_at          | datetime  | not null                       |
+* index on product_name
+* index on seller_id
+* seller_id references users
+
+## CartItem 
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| product_id  | integer   | not null, indexed, foreign key |
+| quantities  | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* user_id references users
+* index on user_id
+* index on product_id
+
+## Review
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| reviewer_id | integer   | not null, indexed, foreign key |
+| product_id  | integer   | not null, indexed, foreign key |
+| rating      | integer   | not null                       |
+| comment     | text      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* reviewer_id references users
+* index on reviewer_id
+* index on product_id
+
