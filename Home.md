@@ -1,4 +1,4 @@
-### ****Welcome to the Ama2on wiki!****
+# Welcome to the Ama2on wiki!
 
 Ama2on is an e-commerce website where you can find and buy the products with affordable price.
 
