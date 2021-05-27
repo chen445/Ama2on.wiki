@@ -1,7 +1,7 @@
-```
+```javascript
 {
-    entities: {
-        users: {
+  entities: {
+       users: {
             1: {
                 id: 1,
                 first_name: "Mikey",
