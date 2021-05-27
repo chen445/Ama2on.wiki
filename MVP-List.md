@@ -1,5 +1,5 @@
 # MVP List
-Ama2on, a clone of Amazon, is a e-commerce website that allows users to find and purchase products with affordable price. 
+Ama2on, a clone of Amazon, is an e-commerce website that allows customers to find and purchase products with affordable price. 
 
 ### 1.Hosting on Heroku (0.5 day)
 
