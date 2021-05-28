@@ -1,6 +1,6 @@
 # Ama2on Database Schema
 
-##  `User`
+##  `users`
 | column name      |data type  | details                   |
 |------------------|-----------|---------------------------|
 | `id `            | integer   | not null, primary key     |
@@ -15,7 +15,7 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-## `Product`
+## `products`
 | column name          | data type | details                        |
 |----------------------|-----------|--------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -29,7 +29,7 @@
 * index on `seller_id`
 * `seller_id` references users
 
-## `CartItem `
+## `cartItems `
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
@@ -43,7 +43,7 @@
 * index on `user_id`
 * index on `product_id`
 
-## `Review`
+## `reviews`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
