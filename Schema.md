@@ -29,7 +29,7 @@
 * index on `seller_id`
 * `seller_id` references users
 
-## `cartItems `
+## `cart_items `
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
