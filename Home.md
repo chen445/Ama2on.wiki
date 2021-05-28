@@ -7,3 +7,4 @@ Ama2on, a clone of Amazon, is an e-commerce website that allows customers to fin
 * [MVP List](https://github.com/chen445/Ama2on/wiki/MVP-List)
 * [Schema](https://github.com/chen445/Ama2on/wiki/Schema)
 * [Sample State](https://github.com/chen445/Ama2on/wiki/Sample-State)
+* [Backend Route](https://github.com/chen445/Ama2on/wiki/Backend-Routes)
